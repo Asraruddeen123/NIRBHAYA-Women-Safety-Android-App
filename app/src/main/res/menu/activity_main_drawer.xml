@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_Profile"
+            android:icon="@drawable/baseline_person_24"
+            android:title="@string/menu_Profile" />
+        <item
+            android:id="@+id/nav_Contacts"
+            android:icon="@drawable/contacts"
+            android:title="@string/menu_Contacts" />
+        <item
+            android:id="@+id/nav_Emergency"
+            android:icon="@mipmap/emergency"
+            android:title="@string/menu_Emergency" />
+        <item
+            android:id="@+id/nav_AboutUs"
+            android:icon="@drawable/aboutus"
+            android:title="@string/menu_AboutUs" />
+        <item
+            android:id="@+id/nav_Logout"
+            android:icon="@drawable/logout"
+            android:title="@string/menu_Logout" />
+    </group>
+</menu>
